@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Luna Widgets</string>
+    <string name="timeline_widget_label">Lunatask Day</string>
+    <string name="habit_widget_label">Lunatask Habits</string>
+</resources>

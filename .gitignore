@@ -1,0 +1,23 @@
+# Build outputs
+build/
+app/build/
+*.apk
+*.aab
+
+# Local machine config (contains local SDK path)
+local.properties
+
+# Gradle
+.gradle/
+gradle-app.setting
+
+# Kotlin
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Editor/harness
+.claude/
