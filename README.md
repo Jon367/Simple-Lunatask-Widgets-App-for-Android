@@ -2,6 +2,8 @@
 
 > **Disclaimer:** This app was coded using [Claude](https://claude.com/claude-code) (Anthropic's AI coding assistant), working from a human's requirements, live on-device testing, and iteration.
 
+**[⬇ Download the latest release (SLWA v1 APK)](https://github.com/Jon367/Simple-Lunatask-Widgets-App-for-Android/releases/tag/v1)** -- a signed, universal APK (works on arm64-v8a, armeabi-v7a, x86, and x86_64 devices). It isn't on the Play Store, so sideload it directly.
+
 ## Vision
 
 Lunatask doesn't have an official Android widget, and the community workaround documented in [Lunatask's Tasker integration guide](https://lunatask.app/docs/features/integrations/community-tools#tasker) requires installing and configuring the separate Tasker app plus its HTTP Request plugin just to track a habit or glance at your day. This project is a lighter, purpose-built alternative: two native home-screen widgets that talk to Lunatask (and your phone's calendar) directly, with no intermediary automation app required. One widget shows a single day's calendar events and scheduled tasks in one glanceable list; the other is a one-tap habit tracker for the day.
