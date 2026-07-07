@@ -7,6 +7,11 @@ app/build/
 # Local machine config (contains local SDK path)
 local.properties
 
+# Signing secrets -- never commit a keystore or its credentials
+keystore.properties
+*.jks
+*.keystore
+
 # Gradle
 .gradle/
 gradle-app.setting
